@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .loading{
+            height: 600px;
+            width: 600px;
+            border: 10px solid goldenrod;
+            border-radius: 50%;
+            border-top: 10px ;
+            animation: loading 1.2s linear infinite;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .loading2{
+           margin: ;
+            height: 100px;
+            width: 100px;
+            border: 10px solid goldenrod;
+            border-radius: 50%;
+            border-top: 10px ;
+             animation: loading 1.2s reverse infinite;            
+        }
+
+         @keyframes loading{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+       
+
+    </style>
+</head>
+<body>
+    <div class="loading">
+        <div class="loading2"></div>
+    </div>
+</body>
+</html>

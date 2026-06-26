@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination Registration System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            padding:20px;
+        }
+
+        header{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:20px;
+            border-radius:10px;
+            margin-bottom:20px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+        }
+
+        section{
+            background:white;
+            padding:20px;
+            margin-bottom:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#003366;
+            margin-bottom:15px;
+        }
+
+        ol, ul{
+            margin-left:25px;
+        
+        }
+
+        table{
+            width:100%;
+            
+            margin-top:10px;
+        }
+
+        th{
+            background:#003366;
+            color:white;
+            padding:12px;
+        }
+
+        td{
+            padding:10px;
+            border:1px solid #ccc;
+            text-align:center;
+        }
+
+        tr:nth-child(even){
+            background:#f2f2f2;
+        }
+
+        form{
+            display:grid;
+            gap:15px;
+        }
+
+        label{
+            font-weight:bold;
+            color:#333;
+        }
+
+        input, select{
+            width:100%;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        input[type="file"]{
+            padding:5px;
+        }
+
+        .btn{
+            background:#003366;
+            color:white;
+            padding:12px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .btn:hover{
+            background:#0055aa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Online Examination Registration Portal</h1>
+        <p>Register for Semester Examinations</p>
+    </header>
+    <section>
+        <h2>Instructions</h2>
+        <ol>
+            <li>Fill all details correctly.</li>
+            <li>Upload a recent passport-size photograph.</li>
+            <li>Select subjects carefully before submission.</li>
+            <li>Verify information before registering.</li>
+            <li>Keep a copy of the registration receipt.</li>
+        </ol>
+    </section>
+    <section>
+        <h2>Eligibility Criteria</h2>
+        <ul>
+            <li>Student must be enrolled in the current semester.</li>
+            <li>Minimum 75% attendance is required.</li>
+            <li>All previous semester dues must be cleared.</li>
+            <li>Valid Roll Number is mandatory.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Examination Schedule</h2>
+
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Subject</th>
+                <th>Time</th>
+            </tr>
+
+            <tr>
+                <td>10 Dec 2026</td>
+                <td>Data Structures</td>
+                <td>10:00 AM - 1:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>12 Dec 2026</td>
+                <td>Database Management System</td>
+                <td>10:00 AM - 1:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>15 Dec 2026</td>
+                <td>Operating System</td>
+                <td>10:00 AM - 1:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>18 Dec 2026</td>
+                <td>Computer Networks</td>
+                <td>10:00 AM - 1:00 PM</td>
+            </tr>
+        </table>
+    </section>
+    <section>
+        <h2>Examination Registration Form</h2>
+
+        <form>
+
+            <div>
+                <label>Student Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div>
+                <label>Roll Number</label>
+                <input type="text" placeholder="Enter Roll Number" required>
+            </div>
+
+            <div>
+                <label>Branch</label>
+                <select required>
+                    <option>Select Branch</option>
+                    <option>Computer Science</option>
+                    <option>Information Technology</option>
+                    <option>Electronics</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Semester</label>
+                <select required>
+                    <option>Select Semester</option>
+                    <option>1st Semester</option>
+                    <option>2nd Semester</option>
+                    <option>3rd Semester</option>
+                    <option>4th Semester</option>
+                    <option>5th Semester</option>
+                    <option>6th Semester</option>
+                    <option>7th Semester</option>
+                    <option>8th Semester</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Subject Selection</label>
+                <select required>
+                    <option>Select Subject</option>
+                    <option>Data Structures</option>
+                    <option>DBMS</option>
+                    <option>Operating System</option>
+                    <option>Computer Networks</option>
+                    <option>Software Engineering</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Upload Photo</label>
+                <input type="file" accept="image/*" required>
+            </div>
+
+            <button type="submit" class="btn">
+                Register Now
+            </button>
+
+        </form>
+    </section>
+
+</div>
+
+</body>
+
+</html>
